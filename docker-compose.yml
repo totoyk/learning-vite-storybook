@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    command: pnpm dev --host 0.0.0.0
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+
+  storybook:
+    build: .
+    command: pnpm storybook --host 0.0.0.0 --ci
+    ports:
+      - "6006:6006"
+    volumes:
+      - .:/app
+      - /app/node_modules

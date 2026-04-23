@@ -2,6 +2,8 @@
   "include": [
     "src/**/*.ts",
     "src/**/*.tsx",
+    "stories/**/*.ts",
+    "stories/**/*.tsx",
     ".storybook/**/*.ts",
     "vite.config.ts",
     "vitest.shims.d.ts"
